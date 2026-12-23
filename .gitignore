@@ -12,3 +12,5 @@ video/
 # Marcas de Syncthing
 .stfolder/
 .stversions/
+# Multimedia de cada proyecto: no se sincroniza
+04_multimedia/
