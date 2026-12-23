@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "type": "YAW_SPIN",
+  "name": "TRIAL_YAW_SPIN_20261128T132620Z",
+  "source": "sensor",
+  "started_utc": "2026-11-28T13:26:20.105127+00:00",
+  "started_unix": 1795872380.1051273,
+  "config": {
+   "side": "both",
+   "level": 100,
+   "spinS": 8,
+   "auto": true,
+   "wind_ms": null,
+   "wind_dir_deg": null,
+   "notes": "",
+   "mass_kg": 165,
+   "thrust_fwd_kgf": 9.5,
+   "thrust_rev_kgf": 5.5,
+   "thrust_exp": 2,
+   "battery_wh": 5120
+  },
+  "wind_ms": null,
+  "wind_dir_deg": null,
+  "notes": "",
+  "model": {
+   "mass_kg": 165.0,
+   "m_surge_kg": 181.5,
+   "xudot_frac": -0.1,
+   "izz_kgm2": 185.0,
+   "t_yaw_s": 1.6,
+   "yaw_d1": 115.625,
+   "max_speed_kn": 4.0,
+   "xu_lin_frac": 0.2,
+   "xu_quad_frac": 0.8,
+   "xu_lin": 18.11722,
+   "xu_quad": 35.22011,
+   "thrust_fwd_kgf": 9.5,
+   "thrust_rev_kgf": 5.5,
+   "thrust_exp": 2.0,
+   "motor_y_m": 0.765,
+   "r_max_deg_s": 1000.0,
+   "t_prop_s": 0.1,
+   "battery_wh": 5120.0
+  },
+  "motor_config": {
+   "fwd_deadzone": 14.0,
+   "fwd_saturation": 98.0,
+   "bwd_deadzone": 14.0,
+   "bwd_saturation": 98.0
+  },
+  "offsets_config": {
+   "imu": {
+    "x": -0.545,
+    "y": 0.135,
+    "z": -0.233,
+    "roll_deg": 180.0,
+    "pitch_deg": 0.0,
+    "yaw_deg": 90.0,
+    "mag_declination_deg": 1.3,
+    "mag_user_offset_deg": 2.5
+   },
+   "gnss_bow": {
+    "x": 0.802,
+    "y": 0.0,
+    "z": -0.293
+   },
+   "gnss_stern": {
+    "x": -0.657,
+    "y": 0.0,
+    "z": -0.293
+   }
+  },
+  "battery_wh": 5120.0,
+  "current_range_a": 100.0,
+  "stopped_utc": "2026-11-28T13:26:59.169766+00:00",
+  "rows": 780,
+  "max_gap_s": 0.069,
+  "brief": {
+   "grade": "good",
+   "izz_kgm2": 240.099,
+   "headline": "Yaw inertia Izz (incl. added): 240.099 kg\u00b7m\u00b2"
+  }
+ },
+ "events": [
+  {
+   "t_unix": 1795872380.1250398,
+   "t_s": 0.02,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  },
+  {
+   "t_unix": 1795872389.7223544,
+   "t_s": 9.611,
+   "kind": "phase",
+   "data": {
+    "phase": "spin_stbd",
+    "port": 100,
+    "stbd": -100
+   }
+  },
+  {
+   "t_unix": 1795872394.1761098,
+   "t_s": 14.065,
+   "kind": "phase",
+   "data": {
+    "phase": "decay_stbd",
+    "port": 0,
+    "stbd": 0
+   }
+  },
+  {
+   "t_unix": 1795872406.0769684,
+   "t_s": 25.966,
+   "kind": "phase",
+   "data": {
+    "phase": "spin_port",
+    "port": -100,
+    "stbd": 100
+   }
+  },
+  {
+   "t_unix": 1795872410.5050228,
+   "t_s": 30.394,
+   "kind": "phase",
+   "data": {
+    "phase": "decay_port",
+    "port": 0,
+    "stbd": 0
+   }
+  }
+ ],
+ "stop_reason": "finished"
+}

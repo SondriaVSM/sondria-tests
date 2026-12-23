@@ -1,0 +1,14 @@
+# Repositorio público: solo los datos del barco y de la sonda.
+# Fuera: vídeos (pesan demasiado), imágenes y PDF (capturas, mapas y documentos ajenos).
+video/
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.pdf
+# Registros del programa del barco: llevan la configuración del GNSS con usuario y contraseña
+*.log
+# Marcas de Syncthing
+.stfolder/
+.stversions/

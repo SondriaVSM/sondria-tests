@@ -1,0 +1,448 @@
+{
+ "meta": {
+  "type": "BOLLARD",
+  "name": "TRIAL_BOLLARD_20261128T125754Z",
+  "source": "sensor",
+  "started_utc": "2026-11-28T12:57:54.357190+00:00",
+  "started_unix": 1795870674.3571904,
+  "config": {
+   "motor": "port",
+   "direction": "fwd",
+   "levels": "10,20,30,40,50,60,70,80,90,100",
+   "holdMaxS": 30,
+   "baselineS": 20,
+   "wind_ms": null,
+   "wind_dir_deg": null,
+   "notes": "",
+   "mass_kg": 165,
+   "thrust_fwd_kgf": 9.5,
+   "thrust_rev_kgf": 5.5,
+   "thrust_exp": 2,
+   "battery_wh": 5120
+  },
+  "wind_ms": null,
+  "wind_dir_deg": null,
+  "notes": "",
+  "model": {
+   "mass_kg": 165.0,
+   "m_surge_kg": 181.5,
+   "xudot_frac": -0.1,
+   "izz_kgm2": 185.0,
+   "t_yaw_s": 1.6,
+   "yaw_d1": 115.625,
+   "max_speed_kn": 4.0,
+   "xu_lin_frac": 0.2,
+   "xu_quad_frac": 0.8,
+   "xu_lin": 18.11722,
+   "xu_quad": 35.22011,
+   "thrust_fwd_kgf": 9.5,
+   "thrust_rev_kgf": 5.5,
+   "thrust_exp": 2.0,
+   "motor_y_m": 0.765,
+   "r_max_deg_s": 1000.0,
+   "t_prop_s": 0.1,
+   "battery_wh": 5120.0
+  },
+  "motor_config": {
+   "fwd_deadzone": 14.0,
+   "fwd_saturation": 98.0,
+   "bwd_deadzone": 14.0,
+   "bwd_saturation": 98.0
+  },
+  "offsets_config": {
+   "imu": {
+    "x": -0.545,
+    "y": 0.135,
+    "z": -0.233,
+    "roll_deg": 180.0,
+    "pitch_deg": 0.0,
+    "yaw_deg": 90.0,
+    "mag_declination_deg": 1.3,
+    "mag_user_offset_deg": 2.5
+   },
+   "gnss_bow": {
+    "x": 0.802,
+    "y": 0.0,
+    "z": -0.293
+   },
+   "gnss_stern": {
+    "x": -0.657,
+    "y": 0.0,
+    "z": -0.293
+   }
+  },
+  "battery_wh": 5120.0,
+  "current_range_a": 100.0,
+  "stopped_utc": "2026-11-28T13:03:12.816702+00:00",
+  "rows": 6354,
+  "max_gap_s": 0.07,
+  "baseline_fallback": null,
+  "brief": {
+   "grade": "fair",
+   "max_power_w": 800.8,
+   "energy_wh": 17.78,
+   "headline": "both fwd: max thrust: 12.0 kgf"
+  }
+ },
+ "events": [
+  {
+   "t_unix": 1795870674.364785,
+   "t_s": 0.008,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  },
+  {
+   "t_unix": 1795870682.2757761,
+   "t_s": 7.93,
+   "kind": "phase",
+   "data": {
+    "phase": "hold_both_10",
+    "port": 10,
+    "stbd": 10
+   }
+  },
+  {
+   "t_unix": 1795870683.1629162,
+   "t_s": 8.817,
+   "kind": "mark",
+   "data": {
+    "flag": "interrupted",
+    "note": "no status from the trial recorder",
+    "step": "hold"
+   }
+  },
+  {
+   "t_unix": 1795870705.8680587,
+   "t_s": 31.522,
+   "kind": "phase",
+   "data": {
+    "phase": "hold_both_20",
+    "port": 20,
+    "stbd": 20
+   }
+  },
+  {
+   "t_unix": 1795870719.5378633,
+   "t_s": 45.192,
+   "kind": "entry",
+   "data": {
+    "motor": "both",
+    "cmd_pct": 20,
+    "kgf": 0.2,
+    "bat_a": 1.7,
+    "bat_v": 26.473,
+    "bat_w": 44.93,
+    "cmd_port_applied": 20.0,
+    "cmd_stbd_applied": 20.0
+   }
+  },
+  {
+   "t_unix": 1795870719.539034,
+   "t_s": 45.193,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  },
+  {
+   "t_unix": 1795870722.051698,
+   "t_s": 47.706,
+   "kind": "phase",
+   "data": {
+    "phase": "hold_both_30",
+    "port": 30,
+    "stbd": 30
+   }
+  },
+  {
+   "t_unix": 1795870738.9967582,
+   "t_s": 64.651,
+   "kind": "entry",
+   "data": {
+    "motor": "both",
+    "cmd_pct": 30,
+    "kgf": 0.8,
+    "bat_a": 2.598,
+    "bat_v": 26.43,
+    "bat_w": 68.64,
+    "cmd_port_applied": 30.0,
+    "cmd_stbd_applied": 30.0
+   }
+  },
+  {
+   "t_unix": 1795870738.9975748,
+   "t_s": 64.652,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  },
+  {
+   "t_unix": 1795870740.425075,
+   "t_s": 66.079,
+   "kind": "phase",
+   "data": {
+    "phase": "hold_both_40",
+    "port": 40,
+    "stbd": 40
+   }
+  },
+  {
+   "t_unix": 1795870760.557998,
+   "t_s": 86.212,
+   "kind": "entry",
+   "data": {
+    "motor": "both",
+    "cmd_pct": 40,
+    "kgf": 1.9,
+    "bat_a": 4.013,
+    "bat_v": 26.35,
+    "bat_w": 105.71,
+    "cmd_port_applied": 40.0,
+    "cmd_stbd_applied": 40.0
+   }
+  },
+  {
+   "t_unix": 1795870760.5586405,
+   "t_s": 86.213,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  },
+  {
+   "t_unix": 1795870762.3688655,
+   "t_s": 88.023,
+   "kind": "phase",
+   "data": {
+    "phase": "hold_both_50",
+    "port": 50,
+    "stbd": 50
+   }
+  },
+  {
+   "t_unix": 1795870778.2737381,
+   "t_s": 103.928,
+   "kind": "entry",
+   "data": {
+    "motor": "both",
+    "cmd_pct": 50,
+    "kgf": 3.8,
+    "bat_a": 7.341,
+    "bat_v": 26.17,
+    "bat_w": 192.06,
+    "cmd_port_applied": 50.0,
+    "cmd_stbd_applied": 50.0
+   }
+  },
+  {
+   "t_unix": 1795870778.2748122,
+   "t_s": 103.929,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  },
+  {
+   "t_unix": 1795870782.498363,
+   "t_s": 108.153,
+   "kind": "phase",
+   "data": {
+    "phase": "hold_both_60",
+    "port": 60,
+    "stbd": 60
+   }
+  },
+  {
+   "t_unix": 1795870796.7137973,
+   "t_s": 122.368,
+   "kind": "entry",
+   "data": {
+    "motor": "both",
+    "cmd_pct": 60,
+    "kgf": 5.2,
+    "bat_a": 10.494,
+    "bat_v": 26.0,
+    "bat_w": 272.8,
+    "cmd_port_applied": 60.0,
+    "cmd_stbd_applied": 60.0
+   }
+  },
+  {
+   "t_unix": 1795870796.714598,
+   "t_s": 122.369,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  },
+  {
+   "t_unix": 1795870803.98324,
+   "t_s": 129.637,
+   "kind": "phase",
+   "data": {
+    "phase": "hold_both_70",
+    "port": 70,
+    "stbd": 70
+   }
+  },
+  {
+   "t_unix": 1795870817.374412,
+   "t_s": 143.029,
+   "kind": "entry",
+   "data": {
+    "motor": "both",
+    "cmd_pct": 70,
+    "kgf": 6.7,
+    "bat_a": 14.226,
+    "bat_v": 25.8,
+    "bat_w": 366.98,
+    "cmd_port_applied": 70.0,
+    "cmd_stbd_applied": 70.0
+   }
+  },
+  {
+   "t_unix": 1795870817.3938985,
+   "t_s": 143.048,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  },
+  {
+   "t_unix": 1795870832.4331326,
+   "t_s": 158.087,
+   "kind": "phase",
+   "data": {
+    "phase": "hold_both_80",
+    "port": 80,
+    "stbd": 80
+   }
+  },
+  {
+   "t_unix": 1795870844.8132102,
+   "t_s": 170.467,
+   "kind": "entry",
+   "data": {
+    "motor": "both",
+    "cmd_pct": 80,
+    "kgf": 8.8,
+    "bat_a": 18.873,
+    "bat_v": 25.56,
+    "bat_w": 482.31,
+    "cmd_port_applied": 80.0,
+    "cmd_stbd_applied": 80.0
+   }
+  },
+  {
+   "t_unix": 1795870844.8145742,
+   "t_s": 170.469,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  },
+  {
+   "t_unix": 1795870854.338632,
+   "t_s": 179.993,
+   "kind": "phase",
+   "data": {
+    "phase": "hold_both_80",
+    "port": 80,
+    "stbd": 80
+   }
+  },
+  {
+   "t_unix": 1795870873.2419624,
+   "t_s": 198.896,
+   "kind": "entry",
+   "data": {
+    "motor": "both",
+    "cmd_pct": 80,
+    "kgf": 8.5,
+    "bat_a": 18.905,
+    "bat_v": 25.53,
+    "bat_w": 482.62,
+    "cmd_port_applied": 80.0,
+    "cmd_stbd_applied": 80.0
+   }
+  },
+  {
+   "t_unix": 1795870873.242943,
+   "t_s": 198.897,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  },
+  {
+   "t_unix": 1795870890.3259928,
+   "t_s": 215.98,
+   "kind": "phase",
+   "data": {
+    "phase": "hold_both_90",
+    "port": 90,
+    "stbd": 90
+   }
+  },
+  {
+   "t_unix": 1795870908.5160596,
+   "t_s": 234.17,
+   "kind": "entry",
+   "data": {
+    "motor": "both",
+    "cmd_pct": 90,
+    "kgf": 10.3,
+    "bat_a": 24.285,
+    "bat_v": 25.237,
+    "bat_w": 612.82,
+    "cmd_port_applied": 90.0,
+    "cmd_stbd_applied": 90.0
+   }
+  },
+  {
+   "t_unix": 1795870908.5172982,
+   "t_s": 234.171,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  },
+  {
+   "t_unix": 1795870924.685634,
+   "t_s": 250.34,
+   "kind": "phase",
+   "data": {
+    "phase": "hold_both_100",
+    "port": 100,
+    "stbd": 100
+   }
+  },
+  {
+   "t_unix": 1795870941.500767,
+   "t_s": 267.155,
+   "kind": "entry",
+   "data": {
+    "motor": "both",
+    "cmd_pct": 100,
+    "kgf": 12,
+    "bat_a": 30.375,
+    "bat_v": 24.903,
+    "bat_w": 756.38,
+    "cmd_port_applied": 100.0,
+    "cmd_stbd_applied": 100.0
+   }
+  },
+  {
+   "t_unix": 1795870941.5020347,
+   "t_s": 267.156,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  }
+ ],
+ "stop_reason": "finished"
+}

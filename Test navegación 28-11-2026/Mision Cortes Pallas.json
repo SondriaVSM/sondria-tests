@@ -1,0 +1,494 @@
+{
+  "format": "controlusv-route",
+  "version": 1,
+  "savedAt": "2026-11-23T14:31:37.896Z",
+  "units": {
+    "coordinates": "WGS84 degrees",
+    "distance": "m",
+    "speed": "kn",
+    "angle": "degrees clockwise from north"
+  },
+  "noGoZones": [
+    {
+      "id": "no-go-1795444165253-7",
+      "name": "No-go area 1",
+      "noGo": "inside",
+      "polygon": [
+        {
+          "lat": 39.24765859734603,
+          "lon": -0.9338470092197326
+        },
+        {
+          "lat": 39.24762576991586,
+          "lon": -0.9328847614206666
+        },
+        {
+          "lat": 39.24835781796534,
+          "lon": -0.9321980471312372
+        },
+        {
+          "lat": 39.24862043423727,
+          "lon": -0.9323718451917387
+        },
+        {
+          "lat": 39.248292163743685,
+          "lon": -0.9333128981058678
+        },
+        {
+          "lat": 39.24789823712317,
+          "lon": -0.9337707076313109
+        }
+      ]
+    },
+    {
+      "id": "no-go-1795444183853-8",
+      "name": "No-go area 2",
+      "noGo": "outside",
+      "polygon": [
+        {
+          "lat": 39.24888213192892,
+          "lon": -0.933184120550635
+        },
+        {
+          "lat": 39.247864658347794,
+          "lon": -0.935898012542026
+        },
+        {
+          "lat": 39.24884877237355,
+          "lon": -0.9371903420612284
+        },
+        {
+          "lat": 39.24753939728589,
+          "lon": -0.9385688268821752
+        },
+        {
+          "lat": 39.24667202707931,
+          "lon": -0.9370934173478531
+        },
+        {
+          "lat": 39.246221657551246,
+          "lon": -0.935402619566787
+        },
+        {
+          "lat": 39.245671201975625,
+          "lon": -0.9344333724274065
+        },
+        {
+          "lat": 39.2460548532876,
+          "lon": -0.9319779463396287
+        },
+        {
+          "lat": 39.24769785799381,
+          "lon": -0.9295655979031778
+        },
+        {
+          "lat": 39.24847726578082,
+          "lon": -0.9283882686019638
+        },
+        {
+          "lat": 39.24875248309692,
+          "lon": -0.9292713604403957
+        },
+        {
+          "lat": 39.2497199050932,
+          "lon": -0.9290559721852389
+        },
+        {
+          "lat": 39.250337046634996,
+          "lon": -0.9285605792027241
+        },
+        {
+          "lat": 39.251321125968815,
+          "lon": -0.9301436828652925
+        },
+        {
+          "lat": 39.2498366620201,
+          "lon": -0.9315760147491403
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "direction": "forward",
+    "completion": "stop",
+    "cruiseSpeedKn": 2,
+    "avoidNoGoZones": false,
+    "avoidanceClearance": 5,
+    "connectorNames": {}
+  },
+  "homeWaypoint": null,
+  "missionItems": [
+    {
+      "id": 3,
+      "type": "mission_start",
+      "name": "Mission Start",
+      "lat": 39.24759429891418,
+      "lon": -0.934020052121781,
+      "radius": 5,
+      "speed": 1,
+      "positioned": true
+    },
+    {
+      "id": 5,
+      "type": "survey",
+      "name": "Survey 1",
+      "lineNames": {},
+      "polygon": [
+        {
+          "lat": 39.24755652052278,
+          "lon": -0.9339252216462057
+        },
+        {
+          "lat": 39.246774004630225,
+          "lon": -0.9336598512049932
+        },
+        {
+          "lat": 39.24648069448588,
+          "lon": -0.9348816556407087
+        },
+        {
+          "lat": 39.24728844261648,
+          "lon": -0.935134371374545
+        }
+      ],
+      "lineAngle": -14,
+      "lineSpacing": 15,
+      "lineExtension": 10,
+      "startWP": 1,
+      "radius": 3,
+      "speed": 1,
+      "lines": [
+        {
+          "id": "5:line:1",
+          "number": 1,
+          "sourceIndex": 1,
+          "name": "Line 1 N-S",
+          "direction": "N-S",
+          "start": {
+            "lat": 39.2468612654213,
+            "lon": -0.9336879450098465
+          },
+          "end": {
+            "lat": 39.24668674383915,
+            "lon": -0.9336317574001398
+          },
+          "length_m": 20.000004187528084
+        },
+        {
+          "id": "5:line:2",
+          "number": 2,
+          "sourceIndex": 2,
+          "name": "Line 2 S-N",
+          "direction": "S-N",
+          "start": {
+            "lat": 39.2466467387033,
+            "lon": -0.9337984016617642
+          },
+          "end": {
+            "lat": 39.24760941195277,
+            "lon": -0.9341083364454676
+          },
+          "length_m": 110.32138887560032
+        },
+        {
+          "id": "5:line:3",
+          "number": 3,
+          "sourceIndex": 3,
+          "name": "Line 3 N-S",
+          "direction": "N-S",
+          "start": {
+            "lat": 39.247572261833746,
+            "lon": -0.9342758998860773
+          },
+          "end": {
+            "lat": 39.246606733567454,
+            "lon": -0.9339650459233887
+          },
+          "length_m": 110.64857450145414
+        },
+        {
+          "id": "5:line:4",
+          "number": 4,
+          "sourceIndex": 4,
+          "name": "Line 4 S-N",
+          "direction": "S-N",
+          "start": {
+            "lat": 39.2465667284316,
+            "lon": -0.9341316901850131
+          },
+          "end": {
+            "lat": 39.24753511171472,
+            "lon": -0.934443463326687
+          },
+          "length_m": 110.97576014914391
+        },
+        {
+          "id": "5:line:5",
+          "number": 5,
+          "sourceIndex": 5,
+          "name": "Line 5 N-S",
+          "direction": "N-S",
+          "start": {
+            "lat": 39.24749796159569,
+            "lon": -0.9346110267672967
+          },
+          "end": {
+            "lat": 39.24652672329575,
+            "lon": -0.9342983344466375
+          },
+          "length_m": 111.30294581789593
+        },
+        {
+          "id": "5:line:6",
+          "number": 6,
+          "sourceIndex": 6,
+          "name": "Line 6 S-N",
+          "direction": "S-N",
+          "start": {
+            "lat": 39.24648671815991,
+            "lon": -0.9344649787082618
+          },
+          "end": {
+            "lat": 39.247460811476664,
+            "lon": -0.9347785902079063
+          },
+          "length_m": 111.63013150694606
+        },
+        {
+          "id": "5:line:7",
+          "number": 7,
+          "sourceIndex": 7,
+          "name": "Line 7 N-S",
+          "direction": "N-S",
+          "start": {
+            "lat": 39.24742366135764,
+            "lon": -0.9349461536485161
+          },
+          "end": {
+            "lat": 39.246446713024056,
+            "lon": -0.9346316229698862
+          },
+          "length_m": 111.95731721782974
+        },
+        {
+          "id": "5:line:8",
+          "number": 8,
+          "sourceIndex": 8,
+          "name": "Line 8 S-N",
+          "direction": "S-N",
+          "start": {
+            "lat": 39.24640670788821,
+            "lon": -0.9347982672315106
+          },
+          "end": {
+            "lat": 39.2473865112386,
+            "lon": -0.9351137170891257
+          },
+          "length_m": 112.28450294824248
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "mission_end",
+      "name": "Mission End",
+      "lat": 39.24755596188109,
+      "lon": -0.9343851457483652,
+      "radius": 5,
+      "speed": 1,
+      "positioned": true
+    }
+  ],
+  "waypoints": [
+    {
+      "lat": 39.24759429891418,
+      "lon": -0.934020052121781,
+      "radius": 5,
+      "speed": 1,
+      "name": "Mission Start"
+    },
+    {
+      "lat": 39.2468612654213,
+      "lon": -0.9336879450098465,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:1",
+      "line_name": "Line 1 N-S",
+      "line_direction": "N-S",
+      "name": "Line 1 N-S Start",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.24668674383915,
+      "lon": -0.9336317574001398,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:1",
+      "line_name": "Line 1 N-S",
+      "line_direction": "N-S",
+      "name": "Line 1 N-S End",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.2466467387033,
+      "lon": -0.9337984016617642,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:2",
+      "line_name": "Line 2 S-N",
+      "line_direction": "S-N",
+      "name": "Line 2 S-N Start",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.24760941195277,
+      "lon": -0.9341083364454676,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:2",
+      "line_name": "Line 2 S-N",
+      "line_direction": "S-N",
+      "name": "Line 2 S-N End",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.247572261833746,
+      "lon": -0.9342758998860773,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:3",
+      "line_name": "Line 3 N-S",
+      "line_direction": "N-S",
+      "name": "Line 3 N-S Start",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.246606733567454,
+      "lon": -0.9339650459233887,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:3",
+      "line_name": "Line 3 N-S",
+      "line_direction": "N-S",
+      "name": "Line 3 N-S End",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.2465667284316,
+      "lon": -0.9341316901850131,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:4",
+      "line_name": "Line 4 S-N",
+      "line_direction": "S-N",
+      "name": "Line 4 S-N Start",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.24753511171472,
+      "lon": -0.934443463326687,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:4",
+      "line_name": "Line 4 S-N",
+      "line_direction": "S-N",
+      "name": "Line 4 S-N End",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.24749796159569,
+      "lon": -0.9346110267672967,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:5",
+      "line_name": "Line 5 N-S",
+      "line_direction": "N-S",
+      "name": "Line 5 N-S Start",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.24652672329575,
+      "lon": -0.9342983344466375,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:5",
+      "line_name": "Line 5 N-S",
+      "line_direction": "N-S",
+      "name": "Line 5 N-S End",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.24648671815991,
+      "lon": -0.9344649787082618,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:6",
+      "line_name": "Line 6 S-N",
+      "line_direction": "S-N",
+      "name": "Line 6 S-N Start",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.247460811476664,
+      "lon": -0.9347785902079063,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:6",
+      "line_name": "Line 6 S-N",
+      "line_direction": "S-N",
+      "name": "Line 6 S-N End",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.24742366135764,
+      "lon": -0.9349461536485161,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:7",
+      "line_name": "Line 7 N-S",
+      "line_direction": "N-S",
+      "name": "Line 7 N-S Start",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.246446713024056,
+      "lon": -0.9346316229698862,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:7",
+      "line_name": "Line 7 N-S",
+      "line_direction": "N-S",
+      "name": "Line 7 N-S End",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.24640670788821,
+      "lon": -0.9347982672315106,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:8",
+      "line_name": "Line 8 S-N",
+      "line_direction": "S-N",
+      "name": "Line 8 S-N Start",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.2473865112386,
+      "lon": -0.9351137170891257,
+      "radius": 3,
+      "speed": 1,
+      "line_id": "5:line:8",
+      "line_name": "Line 8 S-N",
+      "line_direction": "S-N",
+      "name": "Line 8 S-N End",
+      "survey_name": "Survey 1"
+    },
+    {
+      "lat": 39.24755596188109,
+      "lon": -0.9343851457483652,
+      "radius": 5,
+      "speed": 1,
+      "name": "Mission End"
+    }
+  ]
+}

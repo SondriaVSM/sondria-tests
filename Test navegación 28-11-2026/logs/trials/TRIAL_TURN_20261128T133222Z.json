@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "type": "TURN",
+  "name": "TRIAL_TURN_20261128T133222Z",
+  "source": "sensor",
+  "started_utc": "2026-11-28T13:32:22.540163+00:00",
+  "started_unix": 1795872742.540163,
+  "config": {
+   "side": "stbd",
+   "inner": 0,
+   "circles": 2,
+   "pulloutS": 30,
+   "auto": true,
+   "maxDistM": 200,
+   "maxStepS": 120,
+   "wind_ms": null,
+   "wind_dir_deg": null,
+   "notes": "",
+   "mass_kg": 165,
+   "thrust_fwd_kgf": 9.5,
+   "thrust_rev_kgf": 5.5,
+   "thrust_exp": 2,
+   "battery_wh": 5120
+  },
+  "wind_ms": null,
+  "wind_dir_deg": null,
+  "notes": "",
+  "model": {
+   "mass_kg": 165.0,
+   "m_surge_kg": 181.5,
+   "xudot_frac": -0.1,
+   "izz_kgm2": 185.0,
+   "t_yaw_s": 1.6,
+   "yaw_d1": 115.625,
+   "max_speed_kn": 4.0,
+   "xu_lin_frac": 0.2,
+   "xu_quad_frac": 0.8,
+   "xu_lin": 18.11722,
+   "xu_quad": 35.22011,
+   "thrust_fwd_kgf": 9.5,
+   "thrust_rev_kgf": 5.5,
+   "thrust_exp": 2.0,
+   "motor_y_m": 0.765,
+   "r_max_deg_s": 1000.0,
+   "t_prop_s": 0.1,
+   "battery_wh": 5120.0
+  },
+  "motor_config": {
+   "fwd_deadzone": 14.0,
+   "fwd_saturation": 98.0,
+   "bwd_deadzone": 14.0,
+   "bwd_saturation": 98.0
+  },
+  "offsets_config": {
+   "imu": {
+    "x": -0.545,
+    "y": 0.135,
+    "z": -0.233,
+    "roll_deg": 180.0,
+    "pitch_deg": 0.0,
+    "yaw_deg": 90.0,
+    "mag_declination_deg": 1.3,
+    "mag_user_offset_deg": 2.5
+   },
+   "gnss_bow": {
+    "x": 0.802,
+    "y": 0.0,
+    "z": -0.293
+   },
+   "gnss_stern": {
+    "x": -0.657,
+    "y": 0.0,
+    "z": -0.293
+   }
+  },
+  "battery_wh": 5120.0,
+  "current_range_a": 100.0,
+  "stopped_utc": "2026-11-28T13:33:45.903774+00:00",
+  "rows": 1663,
+  "max_gap_s": 0.069,
+  "brief": {
+   "grade": "poor",
+   "headline": "Steady turn rate: 2.582 \u00b0/s"
+  }
+ },
+ "events": [
+  {
+   "t_unix": 1795872742.5439312,
+   "t_s": 0.004,
+   "kind": "phase",
+   "data": {
+    "phase": "ready"
+   }
+  },
+  {
+   "t_unix": 1795872744.392228,
+   "t_s": 1.852,
+   "kind": "phase",
+   "data": {
+    "phase": "approach",
+    "port": 100,
+    "stbd": 100
+   }
+  },
+  {
+   "t_unix": 1795872754.237781,
+   "t_s": 11.698,
+   "kind": "phase",
+   "data": {
+    "phase": "turn",
+    "port": 100,
+    "stbd": 0
+   }
+  },
+  {
+   "t_unix": 1795872786.4357386,
+   "t_s": 43.895,
+   "kind": "mark",
+   "data": {
+    "flag": "interrupted",
+    "note": "no status from the trial recorder",
+    "step": "turn"
+   }
+  }
+ ],
+ "stop_reason": "finished"
+}
