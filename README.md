@@ -10,6 +10,6 @@ Test <lugar o tipo> DD-MM-AAAA/        p. ej. «Test Contreras 19-12-2026»
 └── (opcional) misión .json y notas .txt en la raíz del test
 ```
 - Nombre de la carpeta: **«Test», un nombre corto y la fecha del día con guiones (DD-MM-AAAA)**.
-- Los archivos, tal como salen del barco: sin renombrar ni editar. Si algo hay que corregir, se añade un archivo aparte y se explica en una nota.
-- Un test ya subido no se modifica.
+- Los archivos se suben tal como salen del barco.
+- Se pueden corregir después: la versión anterior queda en el historial. El commit debe decir qué se cambió y por qué, porque los análisis y los resultados ya publicados dependen de estos archivos.
 - No se suben vídeos, imágenes, PDF ni `usv_control.log` (los ignora `.gitignore`; el `.log` lleva la contraseña del GNSS), ni contraseñas o claves.
